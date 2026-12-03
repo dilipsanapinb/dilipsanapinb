@@ -1,65 +1,84 @@
-![MasterHead](https://www.sevenstarwebsolutions.com/wp-content/uploads/2018/02/nodejs.jpg)
 <h1 align="center">Hi 👋, I'm Dilip Sanap</h1>
-<h3 align="center">Experienced Full Stack Developer proficient in Node.js, React.js, Next.js, MongoDB, PostgreSQL, Express.js, JavaScript,TypeScript and GraphQL. Adept at crafting efficient
-backend and frontend solutions, optimizing code, and ensuring high
-performance and security. Skilled in problem-solving and
-collaboration across teams. Quick learner and adaptable
-to leverage Generative AI and master new tech stacks.</h3>
+<h3 align="center">Senior Software Engineer at SecurityBoat | Full Stack Developer<br/>Node.js · Next.js · React · PostgreSQL · GraphQL · LLM & AI-agent integration</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dilipsanapinb&label=Profile%20views&color=0e75b6&style=flat" alt="dilipsanapinb" /> </p>
-
-## Badges
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dilipsanapinb" alt="dilipsanapinb" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🌱 I’m currently working on the tech stacks like **MERN Stack with Next.js framework and GraphQL as API Service**
-
-- 📝 My Portfolio Link [https://dilipsanap.com/](https://dilipsanap.com/)
-
-- 💬 Ask me about **Node.js, React.js,Next.js, MongoDB, SQL,PostgreSQL, GraphQL, Express, Javascript, TypeScript HTML, CSS**
-
-- 📫 How to reach me **dilipsanap028@gmail.com**
-
-- 📄 Know about my experiences [Resume Link](https://dilipsanap.com/Dilip-Sanap-Resume.pdf)
-
-## Connect with me:
-
-<p align="left">
-<a href="https://linkedin.com/in/dilipsanap028" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dilipsanap028" height="30" width="40" /></a>
-<a href="https://fb.com/dilip sanap" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="dilip sanap" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dilipsanap028" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dilipsanap028" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dilipsanap028/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://dilipsanap.com/"><img src="https://img.shields.io/badge/Portfolio-1f3b5c?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:dilipsanap028@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/dilipsanap028"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=dilipsanapinb&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
-## Languages and Tools:
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
+## About me
+
+Full stack software engineer with **3 years** of experience building production web platforms with **Node.js, Next.js/React, PostgreSQL, MongoDB and GraphQL**. As a **Senior Software Engineer at SecurityBoat** (Pune), I lead a 10-member engineering team, own system design and code reviews, and mentor interns.
+
+- 🤖 Building **LLM and AI-agent** features: a multi-stage agent pipeline with knowledge graphs and autonomous agents
+- 🔐 Authentication and access control: **RBAC, JWT, TOTP-based MFA, Argon2id**
+- ⚡ Real-time apps with **Socket.io**, and document pipelines that generate **1,000+ page PDF reports**
+- ☁️ Shipping with **Docker, Kubernetes and AWS**
+- 💬 Ask me about Node.js, Next.js, GraphQL, PostgreSQL, LLM integration and system design
+
+## What I build at work
+
+My work at SecurityBoat is proprietary, so the code is private. Highlights:
+
+- **Bug Bounty Platform** (Next.js, Node.js, PostgreSQL, GraphQL): features end to end on a GraphQL API, GraphQL authentication and authorization, TOTP-based MFA, Argon2id password hashing and automated Playwright report generation.
+- **Attack Surface Management & DRP Module** (Node.js, PostgreSQL, LLMs): built from scratch, with scalable data pipelines for asset discovery and LLM-based analysis of the results.
+- **AI-Agent Platform** (LLMs, AI agents, knowledge graphs): a multi-stage pipeline from AI-driven crawling and knowledge-graph generation to AI planning, autonomous agents and automated reporting.
+- **PTaaS Platform** (Node.js, Express, Next.js, MongoDB, Socket.io): REST APIs with RBAC, real-time chat and notifications, a customised Markdown editor and a 1,000+ page PDF report service.
+
+## Personal projects
+
+- [**Real-Time Task Manager**](https://github.com/dilipsanapinb/real_time_task_manager): React, Node.js, Express, MongoDB, Socket.io. Live task assignment with JWT authentication and role-based access.
+- [**KhanaKhajanaHub**](https://github.com/dilipsanapinb/KhanaKhajanaHub): React, Node.js, Express, MySQL, AWS RDS. Recipe app built on the Spoonacular API. [Live demo](https://khana-khajana-hub.vercel.app)
+- [**Chit-Chat-App**](https://github.com/dilipsanapinb/Chit-Chat-App): MongoDB, Express, React, Node.js, Socket.io. Real-time one-on-one and group chat. [Live demo](https://gentle-dragon-b91caf.netlify.app/)
+
+## Tech stack
+
+**Languages**<br/>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+**Frontend**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+
+**Backend**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SASS Badge](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React Query](https://img.shields.io/badge/-React_Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+**Databases**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Cloud & DevOps**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+
+**AI, testing & tools**<br/>
+![LLMs](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-<br/>
-
-## Github Stats:
- 
-
-<br />
+## GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilipsanapinb&show_icons=true&locale=en" alt="GitHub Stats" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilipsanapinb" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dilipsanapinb&show_icons=true&locale=en" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=dilipsanapinb" alt="GitHub streak" />
 </div>
