@@ -79,6 +79,5 @@ My work at SecurityBoat is proprietary, so the code is private. Highlights:
 ## GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilipsanapinb&show_icons=true&locale=en" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=dilipsanapinb" alt="GitHub streak" />
 </div>
